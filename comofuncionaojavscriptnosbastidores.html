@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript nos Bastidores</title>
+    
+    <link rel="shortcut icon" href="Imagens sitejs/Graphics-Vibe-Developer-Javascript.256.png" type="image/x-icon">
+
+    <style>
+    body {
+ 
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #097e05; 
+      font-size: 3rem;
+      text-shadow: 1px 1px 3px #555;
+    }
+
+    h2, h3, h4 {
+      color: #222;
+      margin-top: 25px;
+    }
+
+    h3 {
+      border-bottom: 2px solid #097e05;
+      padding-bottom: 5px;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+
+
+    li {
+      margin: 6px 0;
+    }
+
+
+    a {
+      color: #097e05;
+      text-decoration: none;
+    }
+
+ a:hover {
+      text-decoration: underline;
+    }
+
+
+
+    hr {
+      border: none;
+      height: 2px;
+      background-color: #097e05;
+      margin: 25px 0;
+    }
+
+
+    b {
+      color: #222;
+    }
+
+    i {
+      font-style: italic;
+      color: #555;
+    }
+
+     .botao {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+  border: 2px solid #000;
+  transition: 0.3s;
+}
+
+
+.botao.vermelho { background-color: #ff0000; border-color: #b30000; }
+.botao.amarelo { background-color: #ffcc00; border-color: #b38f00; color: #000; }
+.botao.verde { background-color: #00cc00; border-color: #009900; }
+.botao.roxa { background-color: #8000ff; border-color: #4b0082; }
+.botao.laranja { background-color: #ff6600; border-color: #b34700; }
+
+
+.botao:hover {
+  opacity: 0.8;
+}
+
+    </style>
+
+</head>
+
+<body>
+<h1>Como o JavaScript funciona por trás dos bastidores</h1>
+<h2>Introdução</h2>
+<p>Quando você escreve um código JavaScript e o executa no navegador, muita coisa acontece nos bastidores.</p>
+<p>O JavaScript não é “mágica” — ele depende de componentes internos do navegador e do computador para funcionar.</p>
+<p>Nesta página, você vai entender como o JavaScript é executado, o que é o motor JavaScript, como funciona o event loop, a pilha de execução (call stack) e o código assíncrono.</p>
+
+<h3>O motor JavaScript</h3>
+<p>O motor JavaScript é o componente do navegador responsável por interpretar e executar o código JavaScript.</p>
+<p>Cada navegador tem seu próprio motor JavaScript:</p>
+<ul>
+    <li>Chrome → V8;</li>
+    <li>Firefox → SpiderMonkey;</li>
+    <li>Safari → JavaScriptCore (também conhecido como Nitro);</li>
+    <li>Edge → Chakra (nas versões antigas) e V8 (nas versões mais recentes).</li>
+</ul>
+<p>O motor V8, criado pelo Google, é o mais conhecido e usado — inclusive no Node.js.</p>
+
+<p>Como o motor funciona?</p>
+<p>1. <b>Parsing:</b> O motor lê o código JavaScript e o converte em uma estrutura chamada AST (Abstract Syntax Tree).</p>
+<p>2. <b>Compilação Just-In-Time (JIT):</b> O motor compila o código em tempo real para código de máquina, que o computador pode entender diretamente.</p>
+<p>3. <b>Execução:</b> O código compilado é executado pela CPU do computador.</p>   
+<h3>A pilha de execução (Call Stack)</h3>
+<p>A pilha de execução é uma estrutura de dados que gerencia a ordem em que as funções são chamadas e executadas.</p>
+<p>Quando uma função é chamada, ela é adicionada ao topo da pilha. Quando a função termina sua execução, ela é removida da pilha.</p>
+<p>Se uma função chama outra função, a nova função é adicionada ao topo da pilha, e assim por diante.</p>
+<h3>O Event Loop</h3>
+<p>O event loop é um mecanismo que permite ao JavaScript lidar com operações assíncronas, como requisições de rede, timers e eventos do usuário.</p>
+<p>O event loop monitora a pilha de execução e a fila de tarefas (task queue).</p>
+<p>Quando a pilha de execução está vazia, o event loop pega a próxima tarefa da fila e a adiciona à pilha para ser executada.</p>
+<h3>Código Assíncrono</h3>
+<p>O JavaScript é single-threaded, o que significa que ele pode executar apenas uma tarefa por vez.</p>
+<p>No entanto, com o uso de callbacks, Promises e async/await, o JavaScript pode lidar com operações assíncronas sem bloquear a execução do código.</p>
+<p>Isso permite que o JavaScript continue respondendo a eventos e executando outras tarefas enquanto aguarda a conclusão de operações demoradas.</p>
+<h4>Resumo do fluxo interno:</h4>
+<ul>
+    <li>O motor JavaScript interpreta e executa o código;</li>
+    <li>A pilha de execução gerencia a ordem das chamadas de função;</li>
+    <li>O event loop coordena a execução de tarefas assíncronas;</li>
+    <li>O código assíncrono permite que o JavaScript seja eficiente e responsivo.</li>
+</ul>
+<p>Compreender esses conceitos é fundamental para escrever código JavaScript eficiente e evitar problemas comuns relacionados à execução assíncrona.</p>
+
+<h3>Conclusão</h3>
+<p>O JavaScript parece simples na superfície, mas seu funcionamento interno é sofisticado e muito bem projetado.</p>
+<p>Graças ao seu modelo de eventos, pilha de execução e event loop, ele consegue lidar com múltiplas tarefas sem bloquear o navegador.</p>
+<p>Entender “o que acontece por trás dos bastidores” é essencial para escrever códigos mais otimizados, rápidos e sem travamentos.</p>
+
+<h4> Quer aprender mais?</h4>
+<a href="htmlcssejavascriptatrindade.html" class= "botao verde"_self">Próxima Página</a> <br> 
+<a href="historiadojs.html" class="botao verde" target="_self">Voltar para a página anterior</a> <br>
+<a href="index.html" class= "botao verde"_self">Voltar para a página inicial</a> <br>
+
+<footer>
+    © 2025 - Criado com 💜 por Steffany Rodrigues
+  </footer>
+
+</body>
+</html>

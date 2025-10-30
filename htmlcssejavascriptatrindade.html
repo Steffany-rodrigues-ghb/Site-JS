@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Trindade da Web</title>
+    <link rel="shortcut icon" href="Imagens sitejs/Graphics-Vibe-Developer-Javascript.256.png" type="image/x-icon">
+    <style>
+body {
+
+    html {
+      scroll-behavior: smooth;
+    }
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 20px;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #570670; 
+      font-size: 3rem;
+      text-shadow: 1px 1px 3px #555;
+    }
+
+    h2, h3, h4 {
+      color: #222;
+      margin-top: 25px;
+    }
+
+    h3 {
+      border-bottom: 2px solid #570670;
+      padding-bottom: 5px;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+
+    
+
+    li {
+      margin: 6px 0;
+    }
+
+
+    a {
+      color: #570670;
+      text-decoration: none;
+    }
+
+ a:hover {
+      text-decoration: underline;
+    }
+
+
+
+    hr {
+      border: none;
+      height: 2px;
+      background-color: #570670;
+      margin: 25px 0;
+    }
+
+
+    b {
+      color: #222;
+    }
+
+    i {
+      font-style: italic;
+      color: #555;
+    }
+
+    a {
+  color: #ff0000;     
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #b30000;     
+  text-decoration: underline;
+}
+
+ .botao {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 5px;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+  border: 2px solid #000;
+  transition: 0.3s;
+}
+
+
+.botao.vermelho { background-color: #ff0000; border-color: #b30000; }
+.botao.amarelo { background-color: #ffcc00; border-color: #b38f00; color: #000; }
+.botao.verde { background-color: #00cc00; border-color: #009900; }
+.botao.roxo { background-color: #8000ff; border-color: #4b0082; }
+.botao.laranja { background-color: #ff6600; border-color: #b34700; }
+
+
+.botao:hover {
+  opacity: 0.8;
+}
+
+
+    </style>
+</head>
+<body>
+<h1>HTML, CSS e JavaScript: a Trindade da Web</h1>
+<h2>Introdução</h2>
+<p>Quando falamos em desenvolvimento web, existe um trio indispensável que forma a base de praticamente todos os sites e aplicativos do mundo: HTML, CSS e JavaScript.</p>
+<p>Cada uma dessas tecnologias tem um papel essencial e, juntas, elas constroem tudo o que você vê e interage na internet.</p>
+
+<h3>HTML — A estrutura</h3>
+<p>O HTML (HyperText Markup Language) é a fundação de toda página da web.</p>
+<p>Ele define a estrutura e o conteúdo, organizando títulos, parágrafos, imagens, links, botões e muito mais.</p>
+<p>Podemos pensar no HTML como o esqueleto de um site — ele dá forma e posiciona cada parte do conteúdo, mas ainda sem cores ou estilos.</p>
+<p>Sem HTML, não existiria nada visível para o usuário — é ele quem diz o que será exibido na tela.</p>
+
+<h3>CSS — A aparência</h3>
+<P>O CSS (Cascading Style Sheets) é o responsável por dar vida visual ao site.</P>
+<p>Com ele, é possível definir cores, fontes, tamanhos, espaçamentos, animações e até layouts responsivos que se adaptam a diferentes tamanhos de tela.</p>
+<p>Enquanto o HTML é o esqueleto, o CSS é o “visual e o design” — ele transforma uma página simples em algo bonito e agradável de usar.</p>
+<p>Graças ao CSS, os sites modernos têm aparência profissional e oferecem experiências visuais envolventes.</p>
+
+<h3>JavaScript — A interação</h3>
+<p>O JavaScript entra como o cérebro da operação.</p>
+<p>É ele quem faz o site responder às ações do usuário, manipular elementos em tempo real, validar formulários, mostrar mensagens, e até se comunicar com servidores.</p>
+<p>Se o HTML é o corpo e o CSS é o estilo, o JavaScript é o cérebro que controla o comportamento.</p>
+<p>Ele torna a página dinâmica, animada e interativa — o que transforma a experiência do usuário.</p>
+
+<h3>Como essas três tecnologias trabalham juntas?</h3>
+<p>Essas três linguagens não competem entre si — elas se complementam.</p>
+<p>Elas se unem da seguinte forma:</p>
+<ul>
+    <li>O HTML cria a estrutura básica da página;</li>
+    <li>O CSS aplica estilos e define a aparência visual;</li>
+    <li>O JavaScript adiciona interatividade e comportamento dinâmico.</li>
+</ul>
+<p>Quando combinadas corretamente, formam a base de qualquer site moderno — desde blogs simples até plataformas complexas, como redes sociais e lojas virtuais.</p>
+
+<h3>Exemplo Prático</h3>
+<p>Imagine uma página de login:</p>
+<ul>
+    <li>O HTML define os campos de entrada para o usuário digitar seu nome e senha;</li>
+    <li>O CSS estiliza esses campos, adiciona cores, bordas e posiciona os elementos na tela;</li>
+    <li>O JavaScript valida as informações inseridas, exibe mensagens de erro se algo estiver errado e envia os dados para o servidor quando o usuário clicar no botão de login.</li>
+</ul>
+
+<h3>Dicas para iniciantes</h3>
+<ul>
+    <li>Comece aprendendo HTML para entender a estrutura básica das páginas;</li>
+    <li>Depois, mergulhe no CSS para dominar o design e a aparência;</li>
+    <li>Por fim, explore o JavaScript para adicionar interatividade e funcionalidades;</li>
+    <li>Pratique criando pequenos projetos que integrem as três tecnologias;</li>
+    <li>Utilize recursos online, tutoriais e comunidades para aprender e tirar dúvidas;</li>
+    <li>Lembre-se: a prática constante é a chave para se tornar um bom desenvolvedor web!</li>
+</ul>
+
+<h3>Conclusão</h3>
+<p>HTML, CSS e JavaScript são as três peças fundamentais da web moderna.</p>
+<p>Juntas, elas permitem criar experiências digitais incríveis, desde sites simples até aplicações web complexas.</p>
+<p>Dominar essas tecnologias é essencial para qualquer pessoa que queira seguir carreira no desenvolvimento web.</p>
+<p>Entender como elas se conectam é o primeiro passo para transformar ideias em experiências digitais reais.</p>
+
+<h4>Quer continuar aprendendo?</h4>
+<a href="ojavascriptnodiaadia.html" class="botao roxo" target="_self">Próxima Página</a> <br>
+<a href="primeirospassoscomjs.html" class="botao roxo" target="_self">Voltar para a página anterior</a> <br>
+<a href="index.html" class="botao roxo" target="_self">Voltar para a página inicial</a> <br>
+
+<h3>Caso deseje aprofundar seus conhecimentos, disponibilizamos um vídeo explicativo:</h3>
+
+<iframe width="600" height="340"
+  src="https://www.youtube.com/embed/B4FU3NFRTDw"
+  title="HTML,CSS e JavaScript"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
+<h3>Aqui disponibilizamos um material de apoio: <a href="https://www.kufunda.net/publicdocs/apostila-html-css-javascript.pdf" download>Apostila HTML, CSS e JavaScript</a></h3>
+<footer>
+    © 2025 - Criado com 💜 por Steffany Rodrigues
+  </footer>
+
+</body>
+</html>
